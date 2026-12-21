@@ -10,7 +10,7 @@ inThisBuild(
       _.filterNot(_.name.exists(_.matches("(Download|Setup) Java .+")))
     },
     githubWorkflowJobSetup += WorkflowStep.Use(
-      UseRef.Public("cachix", "install-nix-action", "v17"),
+      UseRef.Public("cachix", "install-nix-action", "v32"),
       name = Some("Install Nix")
     ),
     githubWorkflowSbtCommand := "nix develop .#${{ matrix.java }} -c sbt",

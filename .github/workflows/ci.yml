@@ -56,7 +56,7 @@ jobs:
         run: 'nix develop .#${{ matrix.java }} -c sbt +update'
 
       - name: Install Nix
-        uses: cachix/install-nix-action@v17
+        uses: cachix/install-nix-action@v32
 
       - name: Start up Postgres
         run: docker compose up -d
@@ -129,7 +129,7 @@ jobs:
         run: 'nix develop .#${{ matrix.java }} -c sbt +update'
 
       - name: Install Nix
-        uses: cachix/install-nix-action@v17
+        uses: cachix/install-nix-action@v32
 
       - name: Download target directories (3, rootJS)
         uses: actions/download-artifact@v6
@@ -211,7 +211,7 @@ jobs:
         run: 'nix develop .#${{ matrix.java }} -c sbt +update'
 
       - name: Install Nix
-        uses: cachix/install-nix-action@v17
+        uses: cachix/install-nix-action@v32
 
       - name: Submit Dependencies
         uses: scalacenter/sbt-dependency-submission@v2
@@ -280,7 +280,7 @@ jobs:
         run: 'nix develop .#${{ matrix.java }} -c sbt +update'
 
       - name: Install Nix
-        uses: cachix/install-nix-action@v17
+        uses: cachix/install-nix-action@v32
 
       - name: Generate site
         run: 'nix develop .#${{ matrix.java }} -c sbt docs/tlSite'
